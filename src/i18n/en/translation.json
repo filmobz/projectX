@@ -1,0 +1,27 @@
+{
+  "translation": {
+    "home": "Home",
+    "classification": "Classification",
+    "contact": "Contact",
+    "title_small": "Food app",
+    "title_main": "Why stay hungry when you can order from Bella Onoje",
+    "subtitle": "Download the Bella Onoje food app now on",
+    "playstore": "Playstore",
+    "appstore": "App Store",
+    "banner_text": "Food for Everyone",
+    "title2": "How the app works",
+    "label": "Create an account",
+    "title3": "Create/login to an existing account to get started",
+    "description1": "An account is created with your email and a desired password",
+    "label5": "Explore varieties",
+    "title": "Shop for your favorites meal as e dey hot.",
+    "description": "Shop for your favorite meals or drinks and enjoy while doing it.",
+    "label7": "Checkout",
+    "title5": "When you done check out and get it delivered.",
+    "description6": "When you done check out and get it delivered with ease.",
+    "download_title": "Download the app now.",
+    "download_subtitle": "Available on your favorite store. Start your premium experience now",
+    "playstore7": "Playstore",
+    "appstore8": "App Store"
+  }
+}
